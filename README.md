@@ -1,16 +1,20 @@
 ## Hi there 👋
 
-<!--
-**GiuseppeAngenica/GiuseppeAngenica** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!  
+I study **economics** and am passionate about **data analysis**, **econometrics**, **Linux automation**, photography, and anything that combines creativity and technology.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technologies & tools
+
+**Languages**
+- Python • R • Stata • LaTeX • Typst • CSS • JSON • HTML
+
+**Linux / Customization**
+- Arch Linux (BTW) • KDE Plasma • Hyprland • Hyprlock • Waybar • SwayNc • Fastfetch
+
+---
+
+Thanks for stopping by!  
+I am planning to start publishing some projects here.
+If you like any of them, please leave a ⭐
