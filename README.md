@@ -8,7 +8,7 @@ I study **economics** and am passionate about **data analysis**, **econometrics*
 ## 🛠️ Technologies & tools
 
 **Languages**
-- Python • R • Stata • LaTeX • Typst • CSS • JSON • HTML
+- Python • R • Stata • LaTeX • Typst • CSS • JSON • HTML • JS • SQL
 
 **Linux / Customization**
 - Arch Linux (BTW) • KDE Plasma • Hyprland • Hyprlock • Waybar • SwayNc • Fastfetch
